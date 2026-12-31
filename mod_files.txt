@@ -1,4 +1,3 @@
 add disk/bb3/Sonic.arl
 add disk/bb3/Sonic.ar.00
 add disk/bb3/Sonic.ar.01
-add mod.ini
